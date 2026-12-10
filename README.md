@@ -1,8 +1,8 @@
 ### Cenaptic
 
-We build software for apartment communities: websites, marketing,
-and the AI that runs alongside them.
+We build systems for apartment communities.
+Websites and marketing first. Then everything around them.
 
-Our work is private while we build. The graph below is real.
+keep going.
 
 **Launching 2027** · [cenaptic.center](https://cenaptic.center)
